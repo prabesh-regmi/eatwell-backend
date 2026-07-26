@@ -1,0 +1,327 @@
+{
+  "pyproject.toml": {
+    "mtime": 1784097271.531666,
+    "ast_hash": "165877b6b982f9e659cb56c2ae245539",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1784097676.82599,
+    "ast_hash": "7dced79fdf6e98ed7bee4cadf0759ce9",
+    "semantic_hash": ""
+  },
+  "alembic/env.py": {
+    "mtime": 1784109128.4440022,
+    "ast_hash": "b9580abba8425cd405ae347d4ea7bd9f",
+    "semantic_hash": ""
+  },
+  "alembic/versions/0001_initial.py": {
+    "mtime": 1784097405.6520028,
+    "ast_hash": "fb2e5b126371685555bf4b89ab154e60",
+    "semantic_hash": ""
+  },
+  "app/__init__.py": {
+    "mtime": 1784097274.059434,
+    "ast_hash": "f5c37f0e5202ee068e75c5aaaa73b5ac",
+    "semantic_hash": ""
+  },
+  "app/api/__init__.py": {
+    "mtime": 1784097645.810846,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/api/v1/__init__.py": {
+    "mtime": 1784101830.078266,
+    "ast_hash": "631e92c8c6f5f55514ef90e2f4ae28bc",
+    "semantic_hash": ""
+  },
+  "app/api/v1/auth.py": {
+    "mtime": 1784105462.4784799,
+    "ast_hash": "28021f5114c6ebdd313ad78eab64cca3",
+    "semantic_hash": ""
+  },
+  "app/api/v1/files.py": {
+    "mtime": 1784109449.6636376,
+    "ast_hash": "6d6cbe59fe116e490c40b5d7f8be2e90",
+    "semantic_hash": ""
+  },
+  "app/api/v1/invitations.py": {
+    "mtime": 1784109069.8787317,
+    "ast_hash": "f1dbd0d46c7105ec5e5c1e8e8a97bd34",
+    "semantic_hash": ""
+  },
+  "app/core/__init__.py": {
+    "mtime": 1784097645.8108382,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/core/config.py": {
+    "mtime": 1784097274.8525887,
+    "ast_hash": "a47a3ebf956ee341513695ff87266d8b",
+    "semantic_hash": ""
+  },
+  "app/core/database.py": {
+    "mtime": 1784102324.549178,
+    "ast_hash": "2c88ff204d2fcf446d80b020c501729d",
+    "semantic_hash": ""
+  },
+  "app/core/logging.py": {
+    "mtime": 1784097278.6581109,
+    "ast_hash": "678d4bc28a9d2543114f907a367e38a6",
+    "semantic_hash": ""
+  },
+  "app/core/permissions.py": {
+    "mtime": 1784097279.1043034,
+    "ast_hash": "eb9c9e9ef2fcafd8985cb9e37d13b904",
+    "semantic_hash": ""
+  },
+  "app/core/security.py": {
+    "mtime": 1784104155.7397609,
+    "ast_hash": "2717cc3666893e89460258adae91b726",
+    "semantic_hash": ""
+  },
+  "app/dependencies/__init__.py": {
+    "mtime": 1784097645.8069959,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/dependencies/auth.py": {
+    "mtime": 1784104177.4070415,
+    "ast_hash": "9bd1d89921a5e645d53efbb0c834ba56",
+    "semantic_hash": ""
+  },
+  "app/main.py": {
+    "mtime": 1784097379.2520223,
+    "ast_hash": "7766c94eca2c15163eb14654f773e5df",
+    "semantic_hash": ""
+  },
+  "app/models/__init__.py": {
+    "mtime": 1784097314.4300046,
+    "ast_hash": "93ca7795f44c049597f434a1ad7c6ca9",
+    "semantic_hash": ""
+  },
+  "app/models/entities.py": {
+    "mtime": 1784110755.5060794,
+    "ast_hash": "b3c3a57c2f64f01e2e094ca38b6d9ead",
+    "semantic_hash": ""
+  },
+  "app/repositories/__init__.py": {
+    "mtime": 1784097645.8069212,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/repositories/users.py": {
+    "mtime": 1784109067.0587473,
+    "ast_hash": "918eef5ba6912367969e7de8b72a4b73",
+    "semantic_hash": ""
+  },
+  "app/schemas/__init__.py": {
+    "mtime": 1784097645.8154275,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/schemas/auth.py": {
+    "mtime": 1784109045.7549443,
+    "ast_hash": "ccc6fa764e7ac19aa1937016ce953a70",
+    "semantic_hash": ""
+  },
+  "app/services/__init__.py": {
+    "mtime": 1784097645.8147614,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "app/services/auth.py": {
+    "mtime": 1784109069.6899478,
+    "ast_hash": "d6a5f4c3c6249cc15d326a28852f6010",
+    "semantic_hash": ""
+  },
+  "app/services/email.py": {
+    "mtime": 1784097327.3892615,
+    "ast_hash": "bccf34659a4118842339a50f0dd7d340",
+    "semantic_hash": ""
+  },
+  "app/storage/__init__.py": {
+    "mtime": 1784097327.0101764,
+    "ast_hash": "fbffc32191b861787f7e234d82b1ba1c",
+    "semantic_hash": ""
+  },
+  "app/storage/backend.py": {
+    "mtime": 1784097324.519728,
+    "ast_hash": "a83809696a7563783114b2a6a5853bed",
+    "semantic_hash": ""
+  },
+  "scripts/seed_admin.py": {
+    "mtime": 1784101852.6360002,
+    "ast_hash": "2ac51b2f9c9c2de43b16e5b6322a4b7b",
+    "semantic_hash": ""
+  },
+  "tests/conftest.py": {
+    "mtime": 1784106411.53825,
+    "ast_hash": "b78e370ce10d2fea1246c4fc09e27f56",
+    "semantic_hash": ""
+  },
+  "tests/test_auth.py": {
+    "mtime": 1784105466.620079,
+    "ast_hash": "2ba7c2454b4991c1e9c42a1ae3c42156",
+    "semantic_hash": ""
+  },
+  "app/api/v1/admin_users.py": {
+    "mtime": 1784109031.7234733,
+    "ast_hash": "0f5d70753f05e5fec6100cb1184d9328",
+    "semantic_hash": ""
+  },
+  "app/api/v1/favorites.py": {
+    "mtime": 1784101823.880527,
+    "ast_hash": "19c1aa2d59be0c219960de8a872653b3",
+    "semantic_hash": ""
+  },
+  "app/api/v1/notes.py": {
+    "mtime": 1784101826.389881,
+    "ast_hash": "9b680db6e6c837021934976a40a226a9",
+    "semantic_hash": ""
+  },
+  "app/api/v1/programs.py": {
+    "mtime": 1784110775.3041418,
+    "ast_hash": "112e783c0e309678279de750d477d6b9",
+    "semantic_hash": ""
+  },
+  "app/api/v1/ratings.py": {
+    "mtime": 1784101823.8953419,
+    "ast_hash": "2bd48586c1675a293aec97fdbc2e4ccb",
+    "semantic_hash": ""
+  },
+  "app/api/v1/recipes.py": {
+    "mtime": 1784101817.3792136,
+    "ast_hash": "183f23b7cf5b77e33230ab02ac8dee85",
+    "semantic_hash": ""
+  },
+  "app/api/v1/skills.py": {
+    "mtime": 1784101819.751521,
+    "ast_hash": "eb9fd991e4cbf13d388b8429ee63a3c8",
+    "semantic_hash": ""
+  },
+  "app/api/v1/tips.py": {
+    "mtime": 1784101821.8972378,
+    "ast_hash": "6dedc3c893ee04858ad20a4ecdd1fd00",
+    "semantic_hash": ""
+  },
+  "app/repositories/content.py": {
+    "mtime": 1784101768.608839,
+    "ast_hash": "ceaa4e76dd5f48e594efc64682eacd0b",
+    "semantic_hash": ""
+  },
+  "app/repositories/engagement.py": {
+    "mtime": 1784101771.1152062,
+    "ast_hash": "4c3daa93afc72c3b3896353a40a5649a",
+    "semantic_hash": ""
+  },
+  "app/repositories/programs.py": {
+    "mtime": 1784110790.972848,
+    "ast_hash": "308792d0cba936d1456dfa6333849e1d",
+    "semantic_hash": ""
+  },
+  "app/repositories/recipes.py": {
+    "mtime": 1784109015.2666636,
+    "ast_hash": "5e61dcd1db484bb3572f38058e9933e5",
+    "semantic_hash": ""
+  },
+  "app/schemas/content.py": {
+    "mtime": 1784101757.0735826,
+    "ast_hash": "7802c2d0c000b191595c0608ca0c3aa0",
+    "semantic_hash": ""
+  },
+  "app/schemas/engagement.py": {
+    "mtime": 1784101761.2676647,
+    "ast_hash": "9b28dade4be6822f65cb6a576cad464c",
+    "semantic_hash": ""
+  },
+  "app/schemas/programs.py": {
+    "mtime": 1784110758.9120862,
+    "ast_hash": "a4cfa0e756aecac28b7df708396d310d",
+    "semantic_hash": ""
+  },
+  "app/schemas/recipes.py": {
+    "mtime": 1784109002.1728728,
+    "ast_hash": "8fd4858c78a9cc83c0f43f080855c08e",
+    "semantic_hash": ""
+  },
+  "app/schemas/users_admin.py": {
+    "mtime": 1784109026.0110888,
+    "ast_hash": "76e418451b0f6160bafb0b6ef06e9d7e",
+    "semantic_hash": ""
+  },
+  "app/services/content.py": {
+    "mtime": 1784101797.5423398,
+    "ast_hash": "b44ed1604a5d1b0dfd0ef6e637e17cff",
+    "semantic_hash": ""
+  },
+  "app/services/domain/__init__.py": {
+    "mtime": 1784101753.8219366,
+    "ast_hash": "ccf9bfea76638cac33519f501dda250a",
+    "semantic_hash": ""
+  },
+  "app/services/domain/weeks.py": {
+    "mtime": 1784101753.922772,
+    "ast_hash": "ce28ec4042416009d18b464bb612ea49",
+    "semantic_hash": ""
+  },
+  "app/services/engagement.py": {
+    "mtime": 1784101803.9786344,
+    "ast_hash": "68b1f5d0d44ec1d2f17a31c8968ae4ea",
+    "semantic_hash": ""
+  },
+  "app/services/programs.py": {
+    "mtime": 1784110766.0978053,
+    "ast_hash": "8b2397f60920809ece8dea5c219525c1",
+    "semantic_hash": ""
+  },
+  "app/services/recipes.py": {
+    "mtime": 1784109015.6447651,
+    "ast_hash": "ec35553bf752d365e390ec7a14d12714",
+    "semantic_hash": ""
+  },
+  "app/services/users_admin.py": {
+    "mtime": 1784109031.4147158,
+    "ast_hash": "c5099e22e70164aedb1f2821f66f608d",
+    "semantic_hash": ""
+  },
+  "scripts/seed_demo.py": {
+    "mtime": 1784101839.916901,
+    "ast_hash": "fda605b34162808eee08438036af10da",
+    "semantic_hash": ""
+  },
+  "tests/test_recipes_programs.py": {
+    "mtime": 1784101846.4662538,
+    "ast_hash": "f0b34cb3fc36d350cc9414fb6eb20b5c",
+    "semantic_hash": ""
+  },
+  "tests/test_weeks.py": {
+    "mtime": 1784106445.748575,
+    "ast_hash": "eb3f20c5446171ce303f67b42c21fbad",
+    "semantic_hash": ""
+  },
+  "tests/test_api_misc.py": {
+    "mtime": 1784106581.3260777,
+    "ast_hash": "d6407dbbc7815e3ddae29a790a535a27",
+    "semantic_hash": ""
+  },
+  "tests/test_auth_edge.py": {
+    "mtime": 1784106428.623907,
+    "ast_hash": "e470f9b41206061dea696564a38b4b08",
+    "semantic_hash": ""
+  },
+  "tests/test_content_engagement.py": {
+    "mtime": 1784106433.524256,
+    "ast_hash": "fa763f1b1a1168f112c27ebab9e037bc",
+    "semantic_hash": ""
+  },
+  "alembic/versions/0002_open_invites.py": {
+    "mtime": 1784109041.7739787,
+    "ast_hash": "236f929f88bf7722eb80a10790e9ca6a",
+    "semantic_hash": ""
+  },
+  "alembic/versions/0003_program_recipe_multi_week.py": {
+    "mtime": 1784110756.849205,
+    "ast_hash": "ea23493be036c992197919bf8a90dfa7",
+    "semantic_hash": ""
+  }
+}

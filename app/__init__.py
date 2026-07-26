@@ -1,0 +1,1 @@
+"""EatWell FastAPI application package."""
