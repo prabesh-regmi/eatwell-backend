@@ -35,7 +35,7 @@
     "semantic_hash": ""
   },
   "app/api/v1/auth.py": {
-    "mtime": 1784969373.9989734,
+    "mtime": 1785036365.0969646,
     "ast_hash": "f74be1b556355b7f38783f8cf669f937",
     "semantic_hash": ""
   },
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "app/core/config.py": {
-    "mtime": 1784097274.8525887,
-    "ast_hash": "a47a3ebf956ee341513695ff87266d8b",
+    "mtime": 1784969601.0010183,
+    "ast_hash": "fdae937cb7171079566d6ee182d4adde",
     "semantic_hash": ""
   },
   "app/core/database.py": {
@@ -130,13 +130,13 @@
     "semantic_hash": ""
   },
   "app/services/auth.py": {
-    "mtime": 1784969371.7269807,
-    "ast_hash": "660e99c4b3c51d15060cd784b76de12f",
+    "mtime": 1785038936.3578167,
+    "ast_hash": "347f635c06e71d476d5ba6cfc054be45",
     "semantic_hash": ""
   },
   "app/services/email.py": {
-    "mtime": 1784097327.3892615,
-    "ast_hash": "bccf34659a4118842339a50f0dd7d340",
+    "mtime": 1785038932.5539455,
+    "ast_hash": "9ebfb4eb545d1b7294d4ae8d2748af90",
     "semantic_hash": ""
   },
   "app/storage/__init__.py": {
@@ -305,7 +305,7 @@
     "semantic_hash": ""
   },
   "tests/test_auth_edge.py": {
-    "mtime": 1784969495.4992259,
+    "mtime": 1785036365.0969887,
     "ast_hash": "91bfedf47bd77ef380549b30c0be0f2e",
     "semantic_hash": ""
   },
@@ -462,6 +462,11 @@
   "scripts/migrate_firestore/run.py": {
     "mtime": 1784964437.758544,
     "ast_hash": "dffcd797c458f067b91caf260233ed50",
+    "semantic_hash": ""
+  },
+  "app/services/email_templates.py": {
+    "mtime": 1785038925.6646106,
+    "ast_hash": "28cf050d67e3566012c53e7256cafcc4",
     "semantic_hash": ""
   }
 }

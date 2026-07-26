@@ -38,5 +38,9 @@
   "36": "test_admin_users.py",
   "37": "test_invitations_manage.py",
   "38": "hash_password",
-  "39": ".__init__"
+  "39": ".__init__",
+  "40": ".copy_named",
+  "41": "EmailService",
+  "42": ".bind",
+  "43": ".__init__"
 }

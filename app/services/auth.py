@@ -1,4 +1,5 @@
 import hashlib
+import logging
 import secrets
 from datetime import UTC, datetime, timedelta
 
@@ -39,6 +40,8 @@ from app.schemas.auth import (
 )
 from app.services.email import EmailService
 from app.services.activity import log_activity
+
+logger = logging.getLogger(__name__)
 
 
 def _hash_token(raw: str) -> str:
@@ -165,6 +168,10 @@ class AuthService:
         )
         self.db.commit()
         self.db.refresh(user)
+        try:
+            self.email.send_welcome(to=user.email, first_name=user.first_name)
+        except Exception:
+            logger.exception("Failed to send welcome email to %s", user.email)
         tokens, refresh = self.issue_tokens(user, remember=True)
         return user, tokens, refresh
 
@@ -362,6 +369,10 @@ class AuthService:
             )
         user.hashed_password = hash_password(new_password)
         self.db.commit()
+        try:
+            self.email.send_password_changed(to=user.email)
+        except Exception:
+            logger.exception("Failed to send password-changed email to %s", user.email)
 
     def delete_account(self, user: User) -> None:
         if user.role == Role.ADMIN:
@@ -407,6 +418,10 @@ class AuthService:
         user.hashed_password = hash_password(password)
         record.used_at = datetime.now(UTC)
         self.db.commit()
+        try:
+            self.email.send_password_changed(to=user.email)
+        except Exception:
+            logger.exception("Failed to send password-changed email to %s", user.email)
 
     def _get_valid_invitation(self, raw_token: str) -> Invitation:
         invitation = self.invitations.get_by_token_hash(_hash_token(raw_token))

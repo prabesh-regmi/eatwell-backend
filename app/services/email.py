@@ -3,6 +3,7 @@ import logging
 import resend
 
 from app.core.config import Settings, get_settings
+from app.services import email_templates
 
 logger = logging.getLogger(__name__)
 
@@ -32,23 +33,30 @@ class EmailService:
         resend.Emails.send(params)
 
     def send_invitation(self, *, to: str, invite_url: str) -> None:
-        self.send(
-            to=to,
-            subject="You're invited to EatWell",
-            html=(
-                "<p>You have been invited to join EatWell.</p>"
-                f'<p><a href="{invite_url}">Accept your invitation</a></p>'
-                f"<p>Or open: {invite_url}</p>"
-            ),
+        subject, html = email_templates.invitation_email(
+            invite_url=invite_url,
+            frontend_url=self.settings.frontend_url,
+            expire_days=self.settings.invitation_expire_days,
         )
+        self.send(to=to, subject=subject, html=html)
 
     def send_password_reset(self, *, to: str, reset_url: str) -> None:
-        self.send(
-            to=to,
-            subject="Reset your EatWell password",
-            html=(
-                "<p>We received a request to reset your password.</p>"
-                f'<p><a href="{reset_url}">Reset password</a></p>'
-                f"<p>Or open: {reset_url}</p>"
-            ),
+        subject, html = email_templates.password_reset_email(
+            reset_url=reset_url,
+            frontend_url=self.settings.frontend_url,
+            expire_hours=self.settings.password_reset_expire_hours,
         )
+        self.send(to=to, subject=subject, html=html)
+
+    def send_welcome(self, *, to: str, first_name: str | None = None) -> None:
+        subject, html = email_templates.welcome_email(
+            frontend_url=self.settings.frontend_url,
+            first_name=first_name,
+        )
+        self.send(to=to, subject=subject, html=html)
+
+    def send_password_changed(self, *, to: str) -> None:
+        subject, html = email_templates.password_changed_email(
+            frontend_url=self.settings.frontend_url,
+        )
+        self.send(to=to, subject=subject, html=html)
